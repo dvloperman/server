@@ -1,0 +1,15 @@
+{
+  "name": "untill-we-meet-again-signaling",
+  "version": "1.0.0",
+  "description": "Tiny WebRTC signaling / room-code server for the co-op game",
+  "main": "server.js",
+  "scripts": {
+	"start": "node server.js"
+  },
+  "engines": {
+	"node": ">=18"
+  },
+  "dependencies": {
+	"ws": "^8.18.0"
+  }
+}
